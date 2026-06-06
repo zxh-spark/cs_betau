@@ -33,4 +33,6 @@ unreal/CSBetauUE/.vs/
 # Local runtime/package output
 dist/
 packages/
+unreal/CSBetauUE/Packages/
+assets/ndp48-devpack-enu.exe
 *.zip.tmp
