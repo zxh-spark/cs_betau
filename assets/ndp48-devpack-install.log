@@ -1,0 +1,132 @@
+[A674:9D00][2026-06-05T10:36:14]i001: Burn v3.14.1.8722, Windows v10.0 (Build 26200: Service Pack 0), path: C:\Users\SparkleX\AppData\Local\Temp\{4066D412-666E-4238-992E-5F4E8E9DC60B}\.cr\ndp48-devpack-enu.exe
+[A674:9D00][2026-06-05T10:36:14]i000: Initializing numeric variable 'IgnorePendingReboot' to value '0'
+[A674:9D00][2026-06-05T10:36:14]i009: Command Line: '-burn.clean.room=E:\software\Codex\games\cs_betau\assets\ndp48-devpack-enu.exe -burn.filehandle.attached=644 -burn.filehandle.self=648 /quiet /norestart /log E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install.log'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'WixBundleOriginalSource' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-enu.exe'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'WixBundleOriginalSourceFolder' to value 'E:\software\Codex\games\cs_betau\assets\'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'WixBundleLog' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install.log'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'WixBundleName' to value 'Microsoft .NET Framework 4.8 Developer Pack'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'WixBundleManufacturer' to value 'Microsoft Corporation'
+[A674:6670][2026-06-05T10:36:14]i000: Setting version variable 'WixBundleFileVersion' to value '4.8.3928.0'
+[A674:9D00][2026-06-05T10:36:14]i100: Detect begin, 6 packages
+[A674:9D00][2026-06-05T10:36:14]i000: Registry key not found. Key = 'SOFTWARE\Policies\WiX\Burn'
+[A674:9D00][2026-06-05T10:36:14]i052: Condition 'NOT NetFxBurnPackageCacheDirectory' evaluates to true.
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'NetFxBurnPackageCacheDirectory' to value 'C:\ProgramData\Package Cache'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'netfxfullrefresh_43_CBSValue' to value '1'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'netfxfullrefresh_43_OS_BuildNumber' to value '26200'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'NetFxFullRefresh_InstalledRelease' to value '533509'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting numeric variable 'NetFxFullRefresh_InstalledReleaseExists' to value 1
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'OSBuildNumber' to value '26200'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting string variable 'OSInstallationType' to value 'Client'
+[A674:9D00][2026-06-05T10:36:14]i000: Registry key not found. Key = 'SOFTWARE\Microsoft\GenericBootstrapper\14.0'
+[A674:9D00][2026-06-05T10:36:14]i000: Setting numeric variable 'VS2015GenericBootstrapperInstalled' to value 0
+[A674:9D00][2026-06-05T10:36:14]i000: File search: wfs92442654793B15E3E5534F28F4E27CD4, did not find path: C:\ProgramData\Package Cache\NetFxDevpack_FullRefreshISV_4.8_528216\packages\dotnetframework\NDP48-x86-x64-AllOS-ENU.exe
+[A674:9D00][2026-06-05T10:36:14]i000: Setting numeric variable 'NetFxIsvRefreshIsCached' to value 0
+[A674:9D00][2026-06-05T10:36:14]i000: File search: wfsF93EA3B6D5237BB50F763628FB86F0CB, did not find path: E:\software\Codex\games\cs_betau\assets\\packages\dotnetframework\NDP48-x86-x64-AllOS-ENU.exe
+[A674:9D00][2026-06-05T10:36:14]i000: Setting numeric variable 'NetFxIsvRefreshExists' to value 0
+[A674:9D00][2026-06-05T10:36:14]i052: Condition 'NetFxIsvRefreshIsCached AND NetFxFullRefresh_InstalledReleaseExists AND NetFxFullRefresh_InstalledRelease >= 528216' evaluates to false.
+[A674:9D00][2026-06-05T10:36:14]i101: Detected package: netfxfullrefreshisv, state: Absent, cached: None
+[A674:9D00][2026-06-05T10:36:14]i101: Detected package: netfx_48mtpack.msi, state: Absent, cached: None
+[A674:9D00][2026-06-05T10:36:14]i101: Detected package: netfx_48mtpacklp.msi, state: Absent, cached: None
+[A674:9D00][2026-06-05T10:36:14]i101: Detected package: netfxsdk, state: Absent, cached: None
+[A674:9D00][2026-06-05T10:36:14]i101: Detected package: netfx48_bootstrapper2015.msi, state: Absent, cached: None
+[A674:9D00][2026-06-05T10:36:14]i101: Detected package: netfx48_bootstrapper2017.msi, state: Absent, cached: None
+[A674:9D00][2026-06-05T10:36:14]i052: Condition 'CompatibilityMode = 1' evaluates to true.
+[A674:9D00][2026-06-05T10:36:15]i052: Condition 'RebootPending = 0 OR IgnorePendingReboot = 1' evaluates to true.
+[A674:9D00][2026-06-05T10:36:15]i052: Condition 'Privileged' evaluates to true.
+[A674:9D00][2026-06-05T10:36:15]i052: Condition '((VersionNT = v6.1 AND ServicePackLevel >= 1) OR      (VersionNT = v6.2 AND NOT (OSInstallationType = "Client")) OR      (VersionNT = v6.3) OR      (VersionNT = v10.0 AND OSBuildNumber >= 14393) OR      (VersionNT > v10.0))' evaluates to true.
+[A674:9D00][2026-06-05T10:36:15]i199: Detect complete, result: 0x0
+[A674:9D00][2026-06-05T10:36:15]i200: Plan begin, 6 packages, action: Install
+[A674:9D00][2026-06-05T10:36:15]i052: Condition '((VersionNT <= v10.0 AND VersionNT >= v6.0) AND (NetFxFullRefresh_InstalledReleaseExists = 0 OR NetFxFullRefresh_InstalledRelease <= 528216))' evaluates to false.
+[A674:9D00][2026-06-05T10:36:15]w321: Skipping dependency registration on package with no dependency providers: netfxfullrefreshisv
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleRollbackLog_netfx_48mtpack.msi' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_000_netfx_48mtpack.msi_rollback.log'
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleLog_netfx_48mtpack.msi' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_000_netfx_48mtpack.msi.log'
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleRollbackLog_netfx_48mtpacklp.msi' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_001_netfx_48mtpacklp.msi_rollback.log'
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleLog_netfx_48mtpacklp.msi' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_001_netfx_48mtpacklp.msi.log'
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleRollbackLog_netfxsdk' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_002_netfxsdk_rollback.log'
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleLog_netfxsdk' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_002_netfxsdk.log'
+[A674:9D00][2026-06-05T10:36:15]i052: Condition 'VS2015GenericBootstrapperInstalled' evaluates to false.
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleRollbackLog_netfx48_bootstrapper2017.msi' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_003_netfx48_bootstrapper2017.msi_rollback.log'
+[A674:9D00][2026-06-05T10:36:15]i000: Setting string variable 'WixBundleLog_netfx48_bootstrapper2017.msi' to value 'E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_003_netfx48_bootstrapper2017.msi.log'
+[A674:9D00][2026-06-05T10:36:15]i201: Planned package: netfxfullrefreshisv, state: Absent, default requested: Absent, ba requested: Absent, execute: None, rollback: None, cache: No, uncache: No, dependency: None
+[A674:9D00][2026-06-05T10:36:15]i201: Planned package: netfx_48mtpack.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[A674:9D00][2026-06-05T10:36:15]i201: Planned package: netfx_48mtpacklp.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[A674:9D00][2026-06-05T10:36:15]i201: Planned package: netfxsdk, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[A674:9D00][2026-06-05T10:36:15]i201: Planned package: netfx48_bootstrapper2015.msi, state: Absent, default requested: Absent, ba requested: Absent, execute: None, rollback: None, cache: No, uncache: No, dependency: None
+[A674:9D00][2026-06-05T10:36:15]i201: Planned package: netfx48_bootstrapper2017.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[A674:9D00][2026-06-05T10:36:15]i299: Plan complete, result: 0x0
+[A674:9D00][2026-06-05T10:36:15]i300: Apply begin
+[A674:9D00][2026-06-05T10:36:15]i010: Launching elevated engine process.
+[A674:9D00][2026-06-05T10:36:15]i011: Launched elevated engine process.
+[A674:9D00][2026-06-05T10:36:15]i012: Connected to elevated engine.
+[A5D0:9C08][2026-06-05T10:36:15]i358: Pausing automatic updates.
+[A5D0:9C08][2026-06-05T10:36:15]i359: Paused automatic updates.
+[A5D0:9C08][2026-06-05T10:36:15]i360: Creating a system restore point.
+[A5D0:9C08][2026-06-05T10:36:16]i361: Created a system restore point.
+[A5D0:9C08][2026-06-05T10:36:16]i370: Session begin, registration key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{362af3ba-ef6b-483c-9cb9-8033838e8b7d}, options: 0x7, disable resume: No
+[A5D0:9C08][2026-06-05T10:36:16]i000: Caching bundle from: 'C:\Users\SparkleX\AppData\Local\Temp\{16B204BA-372B-4CB7-B8F0-F53C0091E95E}\.be\NDP48-DevPack-ENU.exe' to: 'C:\ProgramData\Package Cache\{362af3ba-ef6b-483c-9cb9-8033838e8b7d}\NDP48-DevPack-ENU.exe'
+[A5D0:9C08][2026-06-05T10:36:16]i320: Registering bundle dependency provider: {362af3ba-ef6b-483c-9cb9-8033838e8b7d}, version: 4.8.3928.0
+[A5D0:9C08][2026-06-05T10:36:16]i371: Updating session, registration key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{362af3ba-ef6b-483c-9cb9-8033838e8b7d}, resume: Active, restart initiated: No, disable resume: No
+[A5D0:994C][2026-06-05T10:36:16]i305: Verified acquired payload: netfx_48mtpack.msi at path: C:\ProgramData\Package Cache\.unverified\netfx_48mtpack.msi, moving to: C:\ProgramData\Package Cache\{BAAF5851-0759-422D-A1E9-90061B597188}v4.8.03761\packages\netfxmtpack\netfx_48mtpack.msi.
+[A5D0:994C][2026-06-05T10:36:17]i305: Verified acquired payload: cabB71FE2B0D8117D89E552B3447A6D2058 at path: C:\ProgramData\Package Cache\.unverified\cabB71FE2B0D8117D89E552B3447A6D2058, moving to: C:\ProgramData\Package Cache\{BAAF5851-0759-422D-A1E9-90061B597188}v4.8.03761\packages\netfxmtpack\cab1.cab.
+[A5D0:994C][2026-06-05T10:36:17]i305: Verified acquired payload: netfx_48mtpacklp.msi at path: C:\ProgramData\Package Cache\.unverified\netfx_48mtpacklp.msi, moving to: C:\ProgramData\Package Cache\{A4EA9EE5-7CFF-4C5F-B159-B9B4E5D2BDE2}v4.8.03761\packages\netfxmtpacklp\enu\netfx_48mtpacklp.msi.
+[A5D0:994C][2026-06-05T10:36:17]i305: Verified acquired payload: cab0B4A6D63693EA381F480D891621473B5 at path: C:\ProgramData\Package Cache\.unverified\cab0B4A6D63693EA381F480D891621473B5, moving to: C:\ProgramData\Package Cache\{A4EA9EE5-7CFF-4C5F-B159-B9B4E5D2BDE2}v4.8.03761\packages\netfxmtpacklp\enu\cab1.cab.
+[A5D0:994C][2026-06-05T10:36:17]i305: Verified acquired payload: netfxsdk at path: C:\ProgramData\Package Cache\.unverified\netfxsdk, moving to: C:\ProgramData\Package Cache\{949C0535-171C-480F-9CF4-D25C9E60FE88}v4.8.03928\packages\netfxsdk\sdk_tools48.msi.
+[A5D0:994C][2026-06-05T10:36:17]i305: Verified acquired payload: cabD1E074B22EF2F28C6191A59D9CF2A472 at path: C:\ProgramData\Package Cache\.unverified\cabD1E074B22EF2F28C6191A59D9CF2A472, moving to: C:\ProgramData\Package Cache\{949C0535-171C-480F-9CF4-D25C9E60FE88}v4.8.03928\packages\netfxsdk\sdk_tools48.cab.
+[A5D0:994C][2026-06-05T10:36:17]i305: Verified acquired payload: netfx48_bootstrapper2017.msi at path: C:\ProgramData\Package Cache\.unverified\netfx48_bootstrapper2017.msi, moving to: C:\ProgramData\Package Cache\{7556B2FA-6364-47EE-901D-12B23F78F382}v4.8.04162\packages\netfxCOB\netfx48_bootstrapper2017\netfx48_bootstrapper2017.msi.
+[A5D0:994C][2026-06-05T10:36:17]i305: Verified acquired payload: cab76FD31F69F3B3E0D4BDD223DDF5443A8 at path: C:\ProgramData\Package Cache\.unverified\cab76FD31F69F3B3E0D4BDD223DDF5443A8, moving to: C:\ProgramData\Package Cache\{7556B2FA-6364-47EE-901D-12B23F78F382}v4.8.04162\packages\netfxCOB\netfx48_bootstrapper2017\VS2017_1.cab.
+[A5D0:9C08][2026-06-05T10:36:17]i301: Applying execute package: netfx_48mtpack.msi, action: Install, path: C:\ProgramData\Package Cache\{BAAF5851-0759-422D-A1E9-90061B597188}v4.8.03761\packages\netfxmtpack\netfx_48mtpack.msi, arguments: ' MSIFASTINSTALL="7"'
+[A674:9D00][2026-06-05T10:36:19]i319: Applied execute package: netfx_48mtpack.msi, result: 0x0, restart: None
+[A5D0:9C08][2026-06-05T10:36:19]i325: Registering dependency: {362af3ba-ef6b-483c-9cb9-8033838e8b7d} on package provider: Microsoft.NetFx.MTPack_4.8, package: netfx_48mtpack.msi
+[A5D0:9C08][2026-06-05T10:36:19]i301: Applying execute package: netfx_48mtpacklp.msi, action: Install, path: C:\ProgramData\Package Cache\{A4EA9EE5-7CFF-4C5F-B159-B9B4E5D2BDE2}v4.8.03761\packages\netfxmtpacklp\enu\netfx_48mtpacklp.msi, arguments: ' MSIFASTINSTALL="7"'
+[A674:9D00][2026-06-05T10:36:21]i319: Applied execute package: netfx_48mtpacklp.msi, result: 0x0, restart: None
+[A5D0:9C08][2026-06-05T10:36:21]i325: Registering dependency: {362af3ba-ef6b-483c-9cb9-8033838e8b7d} on package provider: Microsoft.NetFx.MTPackLP_enu_4.8, package: netfx_48mtpacklp.msi
+[A5D0:9C08][2026-06-05T10:36:21]i301: Applying execute package: netfxsdk, action: Install, path: C:\ProgramData\Package Cache\{949C0535-171C-480F-9CF4-D25C9E60FE88}v4.8.03928\packages\netfxsdk\sdk_tools48.msi, arguments: ' MSIFASTINSTALL="7" VSEXTUI="1"'
+[A674:9D00][2026-06-05T10:36:25]i319: Applied execute package: netfxsdk, result: 0x0, restart: None
+[A5D0:9C08][2026-06-05T10:36:25]i325: Registering dependency: {362af3ba-ef6b-483c-9cb9-8033838e8b7d} on package provider: Microsoft.NetFx.SDK_4.8, package: netfxsdk
+[A5D0:9C08][2026-06-05T10:36:25]i301: Applying execute package: netfx48_bootstrapper2017.msi, action: Install, path: C:\ProgramData\Package Cache\{7556B2FA-6364-47EE-901D-12B23F78F382}v4.8.04162\packages\netfxCOB\netfx48_bootstrapper2017\netfx48_bootstrapper2017.msi, arguments: ' MSIFASTINSTALL="7"'
+[A674:9D00][2026-06-05T10:36:26]i319: Applied execute package: netfx48_bootstrapper2017.msi, result: 0x0, restart: None
+[A5D0:9C08][2026-06-05T10:36:26]i325: Registering dependency: {362af3ba-ef6b-483c-9cb9-8033838e8b7d} on package provider: Microsoft.VS.NetFx_Bootstrapper.VS2017.48, package: netfx48_bootstrapper2017.msi
+[A5D0:9C08][2026-06-05T10:36:26]i372: Session end, registration key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{362af3ba-ef6b-483c-9cb9-8033838e8b7d}, resume: ARP, restart: None, disable resume: No
+[A5D0:9C08][2026-06-05T10:36:26]i371: Updating session, registration key: SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{362af3ba-ef6b-483c-9cb9-8033838e8b7d}, resume: ARP, restart initiated: No, disable resume: No
+[A674:9D00][2026-06-05T10:36:26]i399: Apply complete, result: 0x0, restart: None, ba requested restart:  No
+[A674:9D00][2026-06-05T10:36:26]i500: Shutting down, exit code: 0x0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: CommonAppDataFolder = C:\ProgramData\
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: CompatibilityMode = 1
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: IgnorePendingReboot = 0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: NetFxBurnPackageCacheDirectory = C:\ProgramData\Package Cache
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: netfxfullrefresh_43_CBSValue = 1
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: netfxfullrefresh_43_OS_BuildNumber = 26200
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: NetFxFullRefresh_InstalledRelease = 533509
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: NetFxFullRefresh_InstalledReleaseExists = 1
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: NetFxIsvRefreshExists = 0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: NetFxIsvRefreshIsCached = 0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: OSBuildNumber = 26200
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: OSInstallationType = Client
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: Privileged = 1
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: RebootPending = 0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: VersionNT = 10.0.0.0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: VS2015GenericBootstrapperInstalled = 0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleAction = 5
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleElevated = 1
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleFileVersion = 4.8.3928.0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleInstalled = 0
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleLog = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleLog_netfx_48mtpack.msi = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_000_netfx_48mtpack.msi.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleLog_netfx_48mtpacklp.msi = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_001_netfx_48mtpacklp.msi.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleLog_netfx48_bootstrapper2017.msi = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_003_netfx48_bootstrapper2017.msi.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleLog_netfxsdk = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_002_netfxsdk.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleManufacturer = Microsoft Corporation
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleName = Microsoft .NET Framework 4.8 Developer Pack
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleOriginalSource = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-enu.exe
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleOriginalSourceFolder = E:\software\Codex\games\cs_betau\assets\
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleProviderKey = {362af3ba-ef6b-483c-9cb9-8033838e8b7d}
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleRollbackLog_netfx_48mtpack.msi = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_000_netfx_48mtpack.msi_rollback.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleRollbackLog_netfx_48mtpacklp.msi = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_001_netfx_48mtpacklp.msi_rollback.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleRollbackLog_netfx48_bootstrapper2017.msi = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_003_netfx48_bootstrapper2017.msi_rollback.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleRollbackLog_netfxsdk = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-install_002_netfxsdk_rollback.log
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleSourceProcessFolder = E:\software\Codex\games\cs_betau\assets\
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleSourceProcessPath = E:\software\Codex\games\cs_betau\assets\ndp48-devpack-enu.exe
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleTag = 
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleUILevel = 2
+[A674:9D00][2026-06-05T10:36:26]i410: Variable: WixBundleVersion = 4.8.3928.0
+[A674:9D00][2026-06-05T10:36:26]i007: Exit code: 0x0, restarting: No

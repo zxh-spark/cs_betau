@@ -1,0 +1,9 @@
+[submodule "assets/KayKit-Character-Pack-Adventures-1.0"]
+	path = assets/KayKit-Character-Pack-Adventures-1.0
+	url = https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0.git
+[submodule "engine/raylib"]
+	path = engine/raylib
+	url = https://github.com/raysan5/raylib.git
+[submodule "engine/stride"]
+	path = engine/stride
+	url = https://github.com/stride3d/stride.git

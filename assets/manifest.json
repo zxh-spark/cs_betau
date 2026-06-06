@@ -1,0 +1,57 @@
+{
+  "project": "cs_betau",
+  "version": 1,
+  "runtime": {
+    "entry": "cs_betau_native.exe",
+    "engine_base": "raylib",
+    "character_model": "assets/characters/quaternius_swat.glb",
+    "procedural_materials": [
+      {
+        "id": "concrete_blockout",
+        "usage": ["outer_walls", "long_a", "mid_cover"],
+        "status": "active"
+      },
+      {
+        "id": "metal_trim",
+        "usage": ["doors", "frames", "industrial_cover"],
+        "status": "active"
+      },
+      {
+        "id": "crate_wood",
+        "usage": ["site_boxes", "tunnel_cover"],
+        "status": "active"
+      },
+      {
+        "id": "desert_floor",
+        "usage": ["ground_tiles", "site_markings"],
+        "status": "active"
+      },
+      {
+        "id": "tactical_uniform",
+        "usage": ["enemy_model_override"],
+        "status": "active"
+      }
+    ],
+    "generated_audio": [
+      "rifle",
+      "sniper",
+      "hit",
+      "enemy",
+      "reload",
+      "menu_move",
+      "menu_confirm"
+    ]
+  },
+  "fidelity_targets": {
+    "near_term": [
+      "Replace procedural wall colors with authored PBR-like albedo/normal/roughness sets",
+      "Promote enemy character to a rigged tactical character set with stable scale/orientation import rules",
+      "Add baked environment decals and landmark props for Dust-II-inspired readability"
+    ],
+    "mid_term": [
+      "Introduce material manifests per map chunk and per prop family",
+      "Add audio banks for footsteps, reload layers, distant gun reflections, and UI states",
+      "Separate blockout geometry from art geometry so gameplay iteration stays cheap"
+    ]
+  }
+}
