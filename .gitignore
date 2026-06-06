@@ -1,0 +1,36 @@
+# OS and editor state
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Native build outputs
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.dll
+*.log
+!assets/ndp48-devpack-install*.log
+!unreal/CSBetauUE/Build/Windows/FileOpenOrder/*.log
+build/out/
+build/tmp/
+native/build/
+
+# Unreal generated state
+unreal/CSBetauUE/Binaries/
+unreal/CSBetauUE/DerivedDataCache/
+unreal/CSBetauUE/Intermediate/
+unreal/CSBetauUE/Saved/
+unreal/CSBetauUE/.vs/
+
+# Local runtime/package output
+dist/
+packages/
+*.zip.tmp
